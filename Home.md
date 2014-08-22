@@ -3,6 +3,8 @@ Welcome to the smartX wiki!
 This page tries to explain what do values reported by ESXI services mean.
 
 # Brand acronyms
+* **DT**: Toshiba
+* **HDS**: HGST
 * **SSD**: Generic SSD
 * **ST**: Seagate Technology
 * **WD**: Western Digital
