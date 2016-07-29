@@ -1,6 +1,6 @@
-### From Docker image (new!)
+## From Docker image (new!)
 
-## For raspbian:jessie
+### For raspbian:jessie
 On DockerHub: https://hub.docker.com/r/djey/smartx-raspbian/
 
 Get the image:
@@ -11,7 +11,7 @@ To create and start a container from the image, you should try with:
     
     docker run -d -p 80:80 -e PI_CONTROL_ADDRESS='127.0.0.1:4600' --restart=always --name smartx djey/smartx-raspbian:0.1
 
-## For x64 Linux (e.g SynoDocker)
+### For x64 Linux (e.g SynoDocker)
 On DockerHub: https://hub.docker.com/r/djey/smartx-linux-x64/
 
 Get the image:
@@ -22,7 +22,7 @@ To create and start a container from the image, you should try with:
     
     docker run -d -p 80:80 -e PI_CONTROL_ADDRESS='127.0.0.1:4600' --restart=always --name smartx djey/smartx-linux-x64:0.1
 
-## Configuration
+### Configuration
 Things you can customize :
 
 - Host port to access the UI: _-p [host port]:80_
@@ -31,8 +31,7 @@ Things you can customize :
 
 And head to http://[host]/smartx.html with your favorite browser. That's all!
 
-
-### From release
+## From release
 
 Just download archive ( *Raw* button click ): **release/smartX-webapp-<version>.tar.gz** and extract it to a subdirectory (e.g smartX) to your NGINX root.
 
@@ -40,7 +39,7 @@ Please see *Running on a web server => Dedicated server* section below to set up
  
 And go to [this URL](http://localhost/smartX/smartx.html) with your favorite browser. That's all!
 
-### From scratch
+## From scratch
 
 (for developers).
 
