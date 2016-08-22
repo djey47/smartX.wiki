@@ -29,7 +29,7 @@ Things you can customize :
 - Location to Pi-Control services: _PI_CONTROL_ADDRESS='[ip:port]'_
 - Container name, of course ^^: _--name [own fashioned name]_
 
-And head to http://[host]/smartx.html with your favorite browser. That's all!
+And head to http://[host]:[host port]/smartx.html with your favorite browser. That's all!
 
 ## From release
 
