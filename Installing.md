@@ -9,7 +9,7 @@ Get the image:
 
 To create and start a container from the image, you should try with:
     
-    docker run -d -p 80:80 -e PI_CONTROL_ADDRESS='127.0.0.1:4600' --restart=always --name smartx djey/smartx-raspbian:0.1
+    docker run -d -p 80:80 -e PI_CONTROL_SERVICES='127.0.0.1:4600' --restart=always --name smartx djey/smartx-raspbian:0.1
 
 ### For x64 Linux (e.g SynoDocker)
 On DockerHub: https://hub.docker.com/r/djey/smartx-linux-x64/
@@ -20,13 +20,13 @@ Get the image:
 
 To create and start a container from the image, you should try with:
     
-    docker run -d -p 80:80 -e PI_CONTROL_ADDRESS='127.0.0.1:4600' --restart=always --name smartx djey/smartx-linux-x64:0.1
+    docker run -d -p 80:80 -e PI_CONTROL_SERVICES='127.0.0.1:4600' --restart=always --name smartx djey/smartx-linux-x64:0.1
 
 ### Configuration
 Things you can customize :
 
 - Host port to access the UI: _-p [host port]:80_
-- Location to Pi-Control services: _PI_CONTROL_ADDRESS='[ip:port]'_
+- Location to Pi-Control services: _PI_CONTROL_SERVICES='[ip:port]'_
 - Container name, of course ^^: _--name [own fashioned name]_
 
 And head to http://[host]:[host port]/smartx.html with your favorite browser. That's all!
